@@ -11,7 +11,7 @@
 ## Test Configuration
 - **Thread Group:** 20 Concurrent Users (Virtual Users)
 - **Ramp-up Period:** 10 seconds
-- **Loop Count:** 2 (Total: 80 Requests across 2 samplers)
+- **Loop Count:** 8 (Total: 320 Requests across 2 samplers)
 - **CSV Test Data (`cities.csv`):** 5 flight routes (`fromPort`, `toPort`, `Ignore first line = True`)
 - **Samplers & Assertions:**
   - `01_Home_Page`: `GET /`
